@@ -1,0 +1,103 @@
+
+.nav-link {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.dashboard-container {
+  display: flex;
+  margin-top: 30px;
+  width: 100%;
+  height: 100vh;
+  margin-top: 70px;
+  background: #f1f7fc;
+}
+
+.sidebar {
+  width: 180px; 
+  background:linear-gradient(to top,#e49594,#ffffff);
+  color: #4e4bae;
+  font-size: large;
+  padding: 20px;
+  height: calc(100vh - 70px);
+  position: fixed;
+  top: 70px;
+  left: 0;
+  overflow-y: auto;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+.sidebar-title {
+ 
+  color: #ab5250;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.sidebar-title:hover{
+  color: rgb(73, 80, 211);
+}
+.category-list {
+  list-style: none;
+  padding: 0;
+}
+
+.category-item {
+  padding: 10px;
+  color: rebeccapurple;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+.category-item:hover{
+  color: #ffffff;
+}
+
+
+.main-content {
+  background-color: white;
+  margin-left: 180px;
+  width: calc(100% - 180px);
+  padding: 20px; 
+  min-height: 100vh;
+}
+
+
+
+.category-radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+}
+
+.radio-item {
+ padding: 8px 5px;
+ border-radius: 6px;
+ transition: 0.2 ease;
+}
+.radio-item:hover{
+  background: rgba(171,82,80,0.15 );
+}
+.radio-item.active {
+  background: #ab5250;
+  background: linear-gradient(to right, #ab5250,#e6a8a8);  /* same color as your heading */
+  color: white;
+}
+
+.radio-item.active span {
+  color: white;
+}
+
+/* .radio-item input[type="radio"] {
+  transform: scale(1.3);
+  cursor: pointer;
+} */
+
+.radio-item span {
+  cursor: pointer;
+}

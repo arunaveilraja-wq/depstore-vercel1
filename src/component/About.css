@@ -1,0 +1,104 @@
+.about-container {
+  font-family: "Poppins", sans-serif;
+  padding: 40px;
+  background: linear-gradient(to right, #fff7e6, #fff);
+  color: #333;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.about-header h1 {
+  color: #8b4513;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.about-header p {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.about-content {
+    background-image: url(../assets/grocery.webp);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about-image {
+  width: 400px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.about-text {
+  max-width: 600px;
+
+}
+
+.about-text h2 {
+  color: #138448;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.about-text ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.about-text li {
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.about-footer {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 2px solid #eee;
+}
+
+.about-footer h3 {
+  color: #8b4513;
+}
+
+.about-footer p {
+  color: #555;
+  margin: 5px 0;
+}
+.para-head{
+ 
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  
+}
+.paragraph{
+  font-size:x-large;
+  color: rgb(13, 96, 19);
+}
+.paragraph1{
+  font-size: large;
+  color: rgb(20, 54, 126);
+}
+.para-image{
+ 
+  padding-left: 30px;
+  height: 350px;
+  background-image: url('../assets/gro.webp');
+ background-size: contain;
+ background-repeat: no-repeat;
+  background-position: center;
+
+}

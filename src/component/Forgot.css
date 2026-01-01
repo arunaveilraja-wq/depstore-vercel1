@@ -1,0 +1,46 @@
+.clock{
+
+   /* border: 2px solid rgb(224, 224, 240); */
+   align-items: center;
+   box-shadow: 4px 4px 10px rgb(139, 145, 231);
+   margin-top: 50px;
+   background: transparent;
+   border-radius: 10px;
+   color: white;
+   padding: 20px;
+
+}
+.clock-con{
+    border-left: 1px solid white;
+    width: 50px;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.forgot-container{
+      background-image: url("../assets/back.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: flex-end; 
+  align-items: center;
+  padding-right: 100px; 
+}
+.lbut{
+    display: flex;
+    justify-content: space-between;
+}
+.login-left{
+    flex: 1;
+    /* border: 2px solid yellow; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(64, 53, 136);
+    padding: 20px;
+    width: "50px";
+    
+}

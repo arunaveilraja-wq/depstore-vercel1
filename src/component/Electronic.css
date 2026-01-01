@@ -1,0 +1,105 @@
+
+.electronic-container {
+  background-color: white;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.electronic-title {
+  text-align: left;
+  font-size: 1.8rem;
+  font-style: italic;
+  color:purple;
+  font-weight: 700;
+  margin-top: 60px;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.electronic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.electronic-card {
+  width: 160px;          
+  height: 300px;      
+  background-color: white;
+  border-radius: 15px;
+  overflow: hidden;      
+  text-align: center;
+  padding: 10px;
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+  
+}
+
+
+
+.electronic-image {
+   width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0,3 ease;
+  display: block;
+}
+.electronic-image:hover{
+  transform: scale(1.05);
+}
+
+.electronic-details {
+  margin-top: 15px;
+}
+
+.electronic-details h3 {
+  font-size: 18px;
+  color: #4b2e05;
+  margin-bottom: 8px;
+}
+
+.electronic-details p {
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+
+
+.status {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.status.error {
+  color: red;
+}
+
+.electronic-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.electronic-buttons button {
+  flex: 1;
+  padding: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.addcart{
+background-color: white;
+color: purple;
+border: 1px solid purple;
+}
+.buynow{
+background-color: purple;
+color: white;
+border: 1px solid purple;
+}

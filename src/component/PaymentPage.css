@@ -1,0 +1,40 @@
+.payment-container {
+  width: 90%;
+  max-width: 450px;
+  margin: auto;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+.payment-box {
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 5px #ddd;
+}
+
+.online-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.pay-btn, .confirm-btn {
+  width: 100%;
+  background: #0d6efd;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.cod-box {
+  padding: 15px;
+  background: #fff7e6;
+  border-radius: 10px;
+}

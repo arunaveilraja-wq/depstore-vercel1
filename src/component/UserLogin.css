@@ -1,0 +1,48 @@
+.login-background{
+    background-image: url("../assets/back.jpg");
+     background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat; 
+  height: 100vh;                
+  display: flex;               
+  /* justify-content: center; */
+  align-items: center;
+
+}
+.login-container {
+  background-color: transparent;
+  /* padding: 20px 30px; */
+  /* border-radius: 10px; */
+  width: 320px;
+}
+.login-left{
+    flex: 1;
+    /* border: 2px solid yellow; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(64, 53, 136);
+    padding: 20px;
+    width: "50px";
+    
+}
+.login-right{
+    border-left: 1px solid white;
+    width: "50px";
+     flex: 1; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.forget{
+    display: flex;
+    justify-content: space-between;
+}
+.logg{
+  text-align: center;
+  color: white;
+  height: 80px;
+
+}

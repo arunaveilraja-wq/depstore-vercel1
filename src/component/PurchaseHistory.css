@@ -1,0 +1,19 @@
+.purchase-container{
+   
+    padding-top: 0px;
+    margin-top: 20px;
+     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    
+}
+.para-head{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:purple;
+     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.purchase-btn{
+  background:purple;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  border-color: white;
+}
